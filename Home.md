@@ -37,9 +37,9 @@
 * Utilize movie metadata from API
 	
 * Multiple users aspect - 
-        - How to narrow down selection by building a single profile build?? 
-	- Every swipe, narrows down the selection
-	- Confidence level - f.ex 75% Agreed
+        - How to narrow down selection by building a single taste profile? 
+	- Every swipe narrows down the selection
+	- Optional: Confidence level indicator - f.ex 75% Agreed
 	- Authentication is optional, prefered engagement is through sent code 
 	- Gamification, limited time (5 min) - getting selection from top picks
 	- Activity window with possible match selected
