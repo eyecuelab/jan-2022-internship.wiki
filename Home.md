@@ -24,7 +24,7 @@
 
 * Remix.run - works with tailwind css
 
-* API Resources to explore:
+### API Resources to explore:
 
 	*  [JustWatch](https://www.justwatch.com/us/JustWatch-Streaming-API)
 	*  [RealGood](https://reelgood.com/)
