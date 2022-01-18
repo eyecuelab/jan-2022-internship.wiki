@@ -26,8 +26,13 @@
 
 * API Resources to explore:
 
-	- JustWatc https://www.justwatch.com/us/JustWatch-Streaming-API
+	- JustWatch https://www.justwatch.com/us/JustWatch-Streaming-API
 	- RealGood https://reelgood.com/
+        - OMDB API http://www.omdbapi.com/
+        - Lixed.io https://flixed.io/
+        - Guidebox https://www.guidebox.com/
+        
+
 	
 * Utilize movie metadata from API
 	
@@ -44,5 +49,5 @@
 
 ### Technology Stack:
 * [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
-* CSS, [Tailwind CSS](https://tailwindcss.com/docs/installation)
+* CSS, [Tailwind CSS](https://remix.run/docs/en/v1/guides/styling#tailwind)
 * [Prisma.io](https://www.prisma.io/)
