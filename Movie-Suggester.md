@@ -11,7 +11,7 @@
 
 * Only highest review score??
 
-* Will have to be React Native
+* Will have to be React Native, as smartphone users will be targeted
 
 * Mood & director
 
@@ -23,7 +23,7 @@
 
 * Future movies --> share trailer with a friend, maybe??
 
-* Remix - works with tailwind css
+* Remix.run - works with tailwind css
 
 * API Resources to explore:
 
@@ -32,7 +32,8 @@
 	
 * Utilize movie metadata from API
 	
-* Multiple users - single profile build?? 
+* Multiple users aspect - 
+        - How to narrow down selection by building a single profile build?? 
 	- Every swipe, narrows down the selection
 	- Confidence level - f.ex 75% Agreed
 	- Authentication is optional, prefered engagement is through sent code 
@@ -41,7 +42,6 @@
 	- 2nd stage - Voting process??
 	- Ranking of a selected movie, drag and drop??
 	- Veto right - one/two movies to ban, no watching under any circumstances
-	- Whos is jeff lol
 
 ## MVP
 
