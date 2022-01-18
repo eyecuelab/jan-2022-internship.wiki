@@ -1,4 +1,4 @@
-### Brain-storm session outcomes:
+
 * What movie do you want to watch? 
 
 * Pick top fav actors, directors
