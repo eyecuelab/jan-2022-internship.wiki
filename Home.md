@@ -29,7 +29,7 @@
 	*  [JustWatch](https://www.justwatch.com/us/JustWatch-Streaming-API)
 	*  [RealGood](https://reelgood.com/)
         *  [OMDB API](http://www.omdbapi.com/)
-        *  [Lixed.io](https://flixed.io/)
+        *  [Fixed.io](https://flixed.io/)
         *  [Guidebox](https://www.guidebox.com/)
         
 
