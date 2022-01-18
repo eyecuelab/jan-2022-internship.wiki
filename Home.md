@@ -18,7 +18,7 @@
 
 * Categorization per activity: date, dinner, after work? winding down, noise on TV
 
-* How to find group general taste profile, posssibly [tastedive API](https://tastedive.com/read/api)
+* How to find group general taste profile, possibly [tastedive API](https://tastedive.com/read/api)
 
 * Future movies --> share trailer with a friend, maybe??
 
@@ -26,11 +26,11 @@
 
 * API Resources to explore:
 
-	*  JustWatch https://www.justwatch.com/us/JustWatch-Streaming-API
-	*  RealGood https://reelgood.com/
-        *  OMDB API http://www.omdbapi.com/
-        *  Lixed.io https://flixed.io/
-        *  Guidebox https://www.guidebox.com/
+	*  [JustWatch](https://www.justwatch.com/us/JustWatch-Streaming-API)
+	*  [RealGood](https://reelgood.com/)
+        *  [OMDB API](http://www.omdbapi.com/)
+        *  [Lixed.io](https://flixed.io/)
+        *  [Guidebox](https://www.guidebox.com/)
         
 
 	
