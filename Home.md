@@ -43,6 +43,6 @@
 	- Veto right - one/two movies to ban, no watching under any circumstances
 
 ### Technology Stack:
-* [Remix.run](https://remix.run/) [more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ)
+* [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
 * CSS, [Tailwind CSS](https://tailwindcss.com/docs/installation)
 * [Prisma.io](https://www.prisma.io/)
