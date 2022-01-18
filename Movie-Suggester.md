@@ -1,7 +1,5 @@
 ### Movie Suggester App
 
-***
-
 
 * What movie do you want to watch? 
 
@@ -48,8 +46,6 @@
 	- Whos is jeff lol
 
 ## MVP
-***
-
 
 * Authentication - OAth might be preferred
 * Create a general profile - what the user may like
