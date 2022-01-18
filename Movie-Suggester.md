@@ -1,5 +1,3 @@
-### Movie Suggester App
-
 ### Brain-storm session outcomes:
 * What movie do you want to watch? 
 
@@ -27,7 +25,7 @@
 
 * Remix - works with tailwind css
 
-* API Resources:
+* API Resources to explore:
 
 	- JustWatc https://www.justwatch.com/us/JustWatch-Streaming-API
 	- RealGood https://reelgood.com/
