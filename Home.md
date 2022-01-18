@@ -18,7 +18,7 @@
 
 * Categorization per activity: date, dinner, after work? winding down, noise on TV
 
-* How to find group general taste profile
+* How to find group general taste profile, posssibly [tastedive API](https://tastedive.com/read/api)
 
 * Future movies --> share trailer with a friend, maybe??
 
@@ -49,5 +49,5 @@
 
 ### Technology Stack:
 * [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
-* CSS, [Tailwind CSS](https://remix.run/docs/en/v1/guides/styling#tailwind)
+* CSS, [Tailwind CSS + Remix](https://remix.run/docs/en/v1/guides/styling#tailwind)
 * [Prisma.io](https://www.prisma.io/)
