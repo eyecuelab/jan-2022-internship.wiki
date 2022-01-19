@@ -29,3 +29,13 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 * [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
 * CSS, [Tailwind CSS + Remix](https://remix.run/docs/en/v1/guides/styling#tailwind)
 * [Prisma.io](https://www.prisma.io/)
+
+### MVP
+* OAth in place
+* Create a general taste profile by providing the final movie selection (3-5 titles)
+* Movie selection process is shared with friends, friends go through the same voting process, final results are displayed at the end with a confidence level (%) of a pick
+* Mobile-first approach
+
+### Stretch Goals
+* Multi-vendor Authentication - FB, Apple, etc
+* ???
