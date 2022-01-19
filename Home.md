@@ -27,7 +27,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 	*  [JustWatch](https://www.justwatch.com/us/JustWatch-Streaming-API)
 	*  [RealGood](https://reelgood.com/)
         *  [OMDB API](http://www.omdbapi.com/)
-        *  [Fixed.io](https://flixed.io/)
+        *  [Flixed.io](https://flixed.io/)
         *  [Guidebox](https://www.guidebox.com/)
 
 ### Technology Stack:
