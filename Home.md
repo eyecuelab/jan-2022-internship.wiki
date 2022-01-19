@@ -16,6 +16,12 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 ### Diagram
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app.drawio.png]]
 
+* Front-end Resources to explore:
+   * https://www.npmjs.com/package/react-swipeable
+   * https://www.npmjs.com/package/react-easy-swipe
+   * https://openbase.com/categories/js/best-react-swipe-libraries
+   * https://swiperjs.com/
+
 * API Resources to explore:
 
 	*  [JustWatch](https://www.justwatch.com/us/JustWatch-Streaming-API)
@@ -23,7 +29,6 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
         *  [OMDB API](http://www.omdbapi.com/)
         *  [Fixed.io](https://flixed.io/)
         *  [Guidebox](https://www.guidebox.com/)
-        
 
 ### Technology Stack:
 * [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
