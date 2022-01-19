@@ -1,7 +1,7 @@
 ## Brainstorm Ideas
 
 ### Diagram
-[[/movie_app.drawio.png]]
+[[https://github.com/eyecuelab/jan-2022-internship/blob/main/movie_app.drawio.png]]
 
 * What movie do you want to watch? 
 
