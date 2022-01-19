@@ -38,4 +38,4 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 
 ### Stretch Goals
 * Multi-vendor Authentication - FB, Apple, etc
-* ???
+* ??? Need more stretch goals
