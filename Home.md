@@ -1,3 +1,5 @@
+[[https://github.com/eyecuelab/jan-2022-internship/blob/main/header_wiki.png]]
+
 ## Description
 
 Movie Selecting App - shortens the process of movie selection by narrowing down individual user or group interests.  
