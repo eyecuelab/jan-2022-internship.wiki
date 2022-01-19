@@ -36,7 +36,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 * [Prisma.io](https://www.prisma.io/)
 
 ### MVP
-* OAth in place
+* OAuth in place
 * Create a general taste profile by providing the final movie selection (3-5 titles)
 * Movie selection process is shared with friends, friends go through the same voting process, final results are displayed at the end with a confidence level (%) of a pick
 * Mobile-first approach
