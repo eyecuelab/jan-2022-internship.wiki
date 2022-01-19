@@ -16,7 +16,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 - [ ] Comet Haley
 
 ### Diagram
-[[https://github.com/eyecuelab/jan-2022-internship/blob/main/movie_app.drawio.png]]
+[[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app.drawio.png]]
 
 * API Resources to explore:
 
