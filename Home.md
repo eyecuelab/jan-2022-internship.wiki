@@ -1,4 +1,4 @@
-[[https://github.com/eyecuelab/jan-2022-internship/blob/main/header_wiki.png]]
+[[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/header_wiki.png]]
 
 ## Description
 
