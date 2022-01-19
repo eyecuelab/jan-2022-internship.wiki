@@ -1,7 +1,7 @@
 ## Brainstorm Ideas
 
 ### Diagram
-[[images/diagram.jpg]]
+[[images/diagram.png]]
 
 * What movie do you want to watch? 
 
