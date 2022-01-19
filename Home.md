@@ -12,8 +12,6 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 - [ ] As an individual or a group user, I want to be able to swipe left/right to perform final selection from provided 20 movies
 - [ ] Finally, as an individual user, I want to see the final top 5 movie suggestions
 - [ ] As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users.
-- [ ] Neptune
-- [ ] Comet Haley
 
 ### Diagram
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app.drawio.png]]
