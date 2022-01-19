@@ -3,13 +3,13 @@
 Movie Selecting App - shortens the process of movie selection by narrowing down individual user or group interests.  
 
 ### User Stories
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
-- [ ] Jupiter
-- [ ] Saturn
-- [ ] Uranus
+- [ ] As a user, I want to be able to authenticate against the Google Authentication service upon app launch
+- [ ] As an individual or a group user, I want to be able to specify the movie genre I'm most interested in
+- [ ] As an individual or a group user, I want to be able to specify the decade when the movie was filmed
+- [ ] As an individual or a group user, I want to specify the occasion or mood for the movie
+- [ ] As an individual or a group user, I want to be able to swipe left/right to perform final selection from provided 20 movies
+- [ ] Finally, as an individual user, I want to see the final top 5 movie suggestions
+- [ ] As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users.
 - [ ] Neptune
 - [ ] Comet Haley
 
