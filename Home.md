@@ -1,7 +1,7 @@
 ## Brainstorm Ideas
 
 ### Diagram
-[[images/diagram.png]]
+[[/movie_app.drawio.png]]
 
 * What movie do you want to watch? 
 
