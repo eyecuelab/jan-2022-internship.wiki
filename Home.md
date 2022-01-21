@@ -132,12 +132,13 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 
 </details>
 
-### Technology Stack:
+### Proposed Technology Stack:
 * [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
 * CSS, [Tailwind CSS + Remix](https://remix.run/docs/en/v1/guides/styling#tailwind)
 * [Prisma.io](https://www.prisma.io/)
 * [PostgreSQL](https://www.postgresql.org/docs/)
 * [styled-components](https://styled-components.com/)
+* [Ant Design](https://ant.design/docs/react/introduce)
 
 ### MVP
 * Create a general taste profile by providing the final movie selection (3-5 titles)
