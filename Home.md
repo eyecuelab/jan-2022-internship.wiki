@@ -2,16 +2,17 @@
 
 ## Description
 
-Movie Selecting App - shortens the process of movie selection by narrowing down individual user or group interests.  
+Movie Selecting App - shortens the process of movie selection by narrowing down individual user or group interests.
 
 ### User Stories
 - [ ] As a user, I want to be able to authenticate against the Google Authentication service upon app launch
 - [ ] As an individual or a group user, I want to be able to specify the movie genre I'm most interested in
 - [ ] As an individual or a group user, I want to be able to specify the decade when the movie was filmed
-- [ ] As an individual or a group user, I want to specify the occasion or mood for the movie
-- [ ] As an individual or a group user, I want to be able to swipe left/right to perform final selection from provided 20 movies
+- [ ] As an individual or a group user, I want to be able to swipe left/right up/down to perform to provide movie sentiment
+- [ ] As an individual or a group user, I want to see my progress along with other players' progress through the game session
 - [ ] Finally, as an individual user, I want to see the final top 5 movie suggestions
-- [ ] As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users.
+- [ ] As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users
+- [ ] As an individual or a group user, when the game is over I want to see a list of streaming providers that can offer top movie picks
 
 ### Diagram
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app_v2.drawio.png]]
