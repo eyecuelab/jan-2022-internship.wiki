@@ -14,7 +14,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 - [ ] As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users.
 
 ### Diagram
-[[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app.drawio.png]]
+[[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app_v2.drawio.png]]
 
 * Front-end Resources to explore:
    * https://www.npmjs.com/package/react-swipeable
