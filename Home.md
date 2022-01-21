@@ -33,7 +33,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 
 #### TMDB API GET call
 <details>
-<summary>#### TMDB API GET call</summary>
+<summary>Details</summary>
 <br>
 
 ```
