@@ -141,15 +141,16 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 * [Ant Design](https://ant.design/docs/react/introduce)
 
 ### MVP
-* Create a general taste profile by providing the final movie selection (3-5 titles)
-* Movie selection process is shared with friends, friends go through the same voting process, final results are displayed at the end with a confidence level (%) of a pick
-* Multi-user session
-* Shared web session
-* Swipe voting process
+* The App is launched in guest multi-user mode, the user lands on the voting screen
+* User is able to start voting on movie items
+* Multi-user shared web session is created, the user is able to provide access, the user is able to access shared web session with the shared key, friends are able to go through the same voting process
+* Swipe voting process builds top pick selection
+* Top pick movie selection shows streaming providers with the movie ready to stream 
 * Responsive version
 
 ### Stretch Goals
 * Guest VS Multi-vendor Authentication - FB, Apple, etc
 * Single-user mode
 * Narrowing down the selection by diff categories
+* Option to view trailers for the top selection
 
