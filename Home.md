@@ -5,7 +5,7 @@
 Movie Selecting App - shortens the process of movie selection by narrowing down individual user or group interests.
 
 ### User Stories
-- [ ] As a user, I want to be able to authenticate against the Google Authentication service upon app launch
+- [ ] As a user, I want to launch the app as a guest, optionally google auth can be in place to track user activity
 - [ ] As an individual or a group user, I want to be able to specify the movie genre I'm most interested in
 - [ ] As an individual or a group user, I want to be able to specify the decade when the movie was filmed
 - [ ] As an individual or a group user, I want to be able to swipe left/right up/down to perform to provide movie sentiment
