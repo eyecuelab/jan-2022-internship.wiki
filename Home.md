@@ -31,7 +31,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
         *  [Flixed.io](https://flixed.io/)
         *  [Guidebox](https://www.guidebox.com/)
 
-#### TMDB API GET call
+#### Example of TMDB API GET call
 <details>
 <summary>Details</summary>
 <br>
