@@ -31,7 +31,10 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
         *  [Flixed.io](https://flixed.io/)
         *  [Guidebox](https://www.guidebox.com/)
 
-#### TMDB API GET return
+#### TMDB API GET call
+<details>
+<summary>#### TMDB API GET call</summary>
+<br>
 
 ```
 {
@@ -125,6 +128,8 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
     "vote_count": 23318
 }
 ```
+
+</details>
 
 ### Technology Stack:
 * [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
