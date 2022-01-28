@@ -6,11 +6,8 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 
 ### User Stories
 - [ ] As a user, I want to launch the app as a guest, optionally google auth can be in place to track user activity
-- [ ] As an individual or a group user, I want to be able to specify the movie genre I'm most interested in
-- [ ] As an individual or a group user, I want to be able to specify the decade when the movie was filmed
 - [ ] As an individual or a group user, I want to be able to swipe left/right up/down to perform to provide movie sentiment
 - [ ] As an individual or a group user, I want to see my progress along with other players' progress through the game session
-- [ ] Finally, as an individual user, I want to see the final top 5 movie suggestions
 - [ ] As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users
 - [ ] As an individual or a group user, when the game is over I want to see a list of streaming providers that can offer top movie picks
 
