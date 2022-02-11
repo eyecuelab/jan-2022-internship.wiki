@@ -141,7 +141,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 * [Ant Design](https://ant.design/docs/react/introduce)
 
 ### MVP
-* Movie DB API is queried, movie objects of interest are stored in a database, ready to be accessed by a client
+- [x] Movie DB API is queried, movie objects of interest are stored in a database, ready to be accessed by a client
 * The App is launched in guest multi-user mode, the user lands on the voting screen right away
 * User is able to perform voting on movie items
 * Multi-user shared web session is created, the user is able to provide access, the user is able to access shared web session with the shared key, friends are able to go through the same voting process
