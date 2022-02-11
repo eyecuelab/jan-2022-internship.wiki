@@ -172,9 +172,10 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 - [x] The web app is responsive
 
 ### Stretch Goals <a id="stretch"></a>
-- [ ] Multi-vendor Authentication - Google, FB, Apple, etc
 - [ ] Users' progress indicator on main screen
 - [ ] Single-user mode
 - [ ] Narrowing down the selection by diff categories prior to voting
 - [ ] Option to view trailers for the top selection
 
+### Super Stretch Goals <a id="stretch"></a>
+- [ ] Multi-vendor Authentication - Google, FB, Apple, etc
