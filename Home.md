@@ -1,29 +1,46 @@
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/header_wiki.png]]
 
-## Description
+---
+## Table of Contents
+* [Description](#description)
+* [User Stories](#user-stories)
+* [UI Diagram](#ui-diagram)
+* [ERD Diagram](#erd-diagram)
+* [Resources](#resources)
+    - [Front-end Tools](#front-end)
+    - [Remote data API resources](#remote-api)
+    - [API GET call sample](#api-call)
+* [Proposed Technology Stack](#stack)
+* [MPV](#mvp)
+* [Stretch Goals](#stretch)
+---
+
+## Description <a id="description"></a>
 
 Movie Selecting App - shortens the process of movie selection by narrowing down individual user or group interests.
 
-### User Stories
+### User Stories <a id="user-stories"></a>
 * As a user, I want to launch the app as a guest, optionally google auth can be in place to track user activity
 * As an individual or a group user, I want to be able to swipe left/right up/down to perform to provide movie sentiment
 * As an individual or a group user, I want to see my progress along with other players' progress through the game session
 * As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users
 * As an individual or a group user, when the game is over I want to see a list of streaming providers that can offer top movie picks
 
-### UI Diagram
+### UI Diagram <a id="ui-diagram"></a>
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app_v3.drawio.png]]
 
-### Entity Realtionship Diagram (ERD)
+### Entity Realtionship Diagram (ERD) <a id="erd-diagram"></a>
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/erd_model.pdf]]
 
-* Front-end Resources to explore:
+### Resources <a id="resources"></a>
+
+* Front-end Resources to explore: <a id="front-end"></a>
    * https://www.npmjs.com/package/react-swipeable
    * https://www.npmjs.com/package/react-easy-swipe
    * https://openbase.com/categories/js/best-react-swipe-libraries
    * https://swiperjs.com/
 
-* API Resources to explore:
+* API Resources to explore: <a id="remote-api"></a>
 
 	*  [The Movie Data Base -TMDB](https://developers.themoviedb.org/3/getting-started/introduction)
         *  [JustWatch](https://www.justwatch.com/us/JustWatch-Streaming-API)
@@ -32,7 +49,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
         *  [Flixed.io](https://flixed.io/)
         *  [Guidebox](https://www.guidebox.com/)
 
-#### Example of TMDB API GET call
+### Example of TMDB API GET call <a id="api-call"></a>
 <details>
 <summary>Details</summary>
 <br>
@@ -132,7 +149,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 
 </details>
 
-### Proposed Technology Stack:
+### Proposed Technology Stack: <a id="user-stories"></a>
 * [Remix.run](https://remix.run/) ([more about remix](https://www.youtube.com/channel/UC_9cztXyAZCli9Cky6NWWwQ))
 * CSS, [Tailwind CSS + Remix](https://remix.run/docs/en/v1/guides/styling#tailwind)
 * [Prisma.io](https://www.prisma.io/)
@@ -140,7 +157,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 * [styled-components](https://styled-components.com/)
 * [Ant Design](https://ant.design/docs/react/introduce)
 
-### MVP
+### MVP <a id="mvp"></a>
 - [x] Movie DB API is queried, movie objects of interest are stored in a database, ready to be accessed by a client
 - [x] The App is launched in guest multi-user mode, the user lands on the voting screen right away
 - [x] User is able to perform voting on movie items
@@ -149,7 +166,7 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 - [ ] Top pick movie selection shows streaming providers with the movie ready to stream 
 - [x] The web app is responsive
 
-### Stretch Goals
+### Stretch Goals <a id="stretch"></a>
 - [ ] Multi-vendor Authentication - Google, FB, Apple, etc
 - [ ] Users' progress indicator on main screen
 - [ ] Single-user mode
