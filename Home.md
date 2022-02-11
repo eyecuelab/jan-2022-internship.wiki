@@ -5,11 +5,11 @@
 Movie Selecting App - shortens the process of movie selection by narrowing down individual user or group interests.
 
 ### User Stories
-- [ ] As a user, I want to launch the app as a guest, optionally google auth can be in place to track user activity
-- [ ] As an individual or a group user, I want to be able to swipe left/right up/down to perform to provide movie sentiment
-- [ ] As an individual or a group user, I want to see my progress along with other players' progress through the game session
-- [ ] As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users
-- [ ] As an individual or a group user, when the game is over I want to see a list of streaming providers that can offer top movie picks
+* As a user, I want to launch the app as a guest, optionally google auth can be in place to track user activity
+* As an individual or a group user, I want to be able to swipe left/right up/down to perform to provide movie sentiment
+* As an individual or a group user, I want to see my progress along with other players' progress through the game session
+* As a group user, I want to see the final top 5 movie suggestions with confidence level match from other users
+* As an individual or a group user, when the game is over I want to see a list of streaming providers that can offer top movie picks
 
 ### UI Diagram
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_app_v3.drawio.png]]
@@ -142,17 +142,17 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 
 ### MVP
 - [x] Movie DB API is queried, movie objects of interest are stored in a database, ready to be accessed by a client
-* The App is launched in guest multi-user mode, the user lands on the voting screen right away
-* User is able to perform voting on movie items
-* Multi-user shared web session is created, the user is able to provide access, the user is able to access shared web session with the shared key, friends are able to go through the same voting process
-* Voting process should yield top pick movie selection
-* Top pick movie selection shows streaming providers with the movie ready to stream 
-* The web app is responsive
+- [x] The App is launched in guest multi-user mode, the user lands on the voting screen right away
+- [x] User is able to perform voting on movie items
+- [x] Multi-user shared web session is created, the user is able to provide access, the user is able to access shared web session with the shared key, friends are able to go through the same voting process
+- [x] Voting process should yield top pick movie selection
+- [ ] Top pick movie selection shows streaming providers with the movie ready to stream 
+- [x] The web app is responsive
 
 ### Stretch Goals
-* Multi-vendor Authentication - Google, FB, Apple, etc
-* Users' progress indicator on main screen
-* Single-user mode
-* Narrowing down the selection by diff categories prior to voting
-* Option to view trailers for the top selection
+- [ ] Multi-vendor Authentication - Google, FB, Apple, etc
+- [ ] Users' progress indicator on main screen
+- [ ] Single-user mode
+- [ ] Narrowing down the selection by diff categories prior to voting
+- [ ] Option to view trailers for the top selection
 
