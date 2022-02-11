@@ -6,6 +6,7 @@
 * [User Stories](#user-stories)
 * [UI Diagram](#ui-diagram)
 * [ERD Diagram](#erd-diagram)
+* [Design](#design)
 * [Resources](#resources)
     - [Front-end Tools](#front-end)
     - [Remote data API resources](#remote-api)
@@ -31,6 +32,9 @@ Movie Selecting App - shortens the process of movie selection by narrowing down 
 
 ### Entity Realtionship Diagram (ERD) <a id="erd-diagram"></a>
 [[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/erd_model.pdf]]
+
+### Design <a id="design"></a>
+[[https://www.figma.com/file/IgUgpoafcr61goED2jEN1K/Internship_Watch-This?node-id=0%3A1]]
 
 ### Resources <a id="resources"></a>
 
