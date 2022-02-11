@@ -1,5 +1,5 @@
 
-[align="center"[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_logo.png]]
+[[https://github.com/eyecuelab/jan-2022-internship/blob/main/docs/movie_logo.png]]
 
 ---
 ## Table of Contents
