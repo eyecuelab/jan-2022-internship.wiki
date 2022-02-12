@@ -13,7 +13,7 @@
     - [Remote data API resources](#remote-api)
     - [API GET call sample](#api-call)
 * [Proposed Technology Stack](#stack)
-* [MPV](#mvp)
+* [MVP](#mvp)
 * [Stretch Goals](#stretch)
 ---
 
